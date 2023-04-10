@@ -7,7 +7,7 @@ SOC2 compliance refers to an organization's ability to meet the Trust Services C
 
 1. How would you convince your future company to pursue SOC2 compliance?
 
-* With a SOC2 compliance, we will improve our working policies, and we can show our customers they can trust us with their data since we are complying with better and secured practice's to handle their data. SOC2 certificate is of known renown which will show our customers we are a company they can trust, and we will be kept in higher regard when they are choosing between an adversary company or us.
+* With a SOC2 compliance, we will improve our working policies, and we can show our customers they can trust us with their data since we are complying with better and secured practice's to handle their data. SOC2 certificate is of known renown which will show our customers we are a company that meets their expectations, and we will be kept in higher regard when they are choosing between an adversary company or us.
 
 2. What are the five SOC2 Trust Principles?
 * Security, Confidentiality, Availability, Integrity, and Privacy.
