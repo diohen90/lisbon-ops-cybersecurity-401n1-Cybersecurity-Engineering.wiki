@@ -5,7 +5,7 @@
 1. Explain the levels of abstraction in AWS to someone without a technical background.
 * The instance abstraction allows you to have a computer but without it being physical, you don't need a physical space.
 Basically we only need to have a laptop for example, and we can launch an extra computer through the internet without the need of having to buy real one.
-* Think of a container as a portable box that contains everything an application needs to run, including the code, libraries, and dependencies. ECS provides a way to manage and orchestrate these containers, so they can be started, stopped, and scaled up or down based on demand.
+Think of a container as a portable box that contains everything an application needs to run, including the code, libraries, and dependencies. ECS provides a way to manage and orchestrate these containers, so they can be started, stopped, and scaled up or down based on demand.
 
 Overall, container abstraction in AWS provides a way to package and deploy applications in a portable and consistent way, while ECS provides a way to manage and orchestrate those containers, making it easier to run and scale containerized applications.
 
