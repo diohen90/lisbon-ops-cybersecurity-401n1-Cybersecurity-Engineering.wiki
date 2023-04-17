@@ -19,7 +19,7 @@
 
 3. What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?
 
-1. Risk assessment
+## Risk assessment
 
 Looks at risks corresponding to identified parameters for a specific period and must be reevaluated periodically. Managing risks is an ongoing process. The following steps are officially part of a risk assessment as per NIST 800-30:
 
@@ -33,7 +33,7 @@ Looks at risks corresponding to identified parameters for a specific period and 
 * Control recommendation
 * Results documentation
 
-2. Risk analysis
+## Risk analysis
 
 Risk can be analyzed through a qualitative and quantitative lens.
 
@@ -50,7 +50,7 @@ Key pointers to be remembered for risk analysis include:
 * Annual loss expectancy = SLE * ARO
 * Risk value = probability * impact (Probability is how likely it is for the threat to materialize and impact the extent of the damage)
 
-3. Mitigating risk
+## Mitigating risk
 
 There are three acceptable responses to risk mitigation:
 
