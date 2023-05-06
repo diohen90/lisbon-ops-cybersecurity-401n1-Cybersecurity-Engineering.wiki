@@ -1,5 +1,7 @@
 # Public Key Infrastructure (PKI)
 
+![PKI](https://cyberpedia.reasonlabs.com/IMG/public%20key%20infrastructure.jpg)
+
 Public Key Infrastructure (PKI) is a system of technologies, policies, and procedures used to manage and secure digital communications, particularly in the context of encryption and authentication. PKI is based on asymmetric cryptography, which involves the use of a pair of cryptographic keys: a public key and a private key.
 
 The main purpose of PKI is to enable secure and trusted communication over insecure networks like the internet. It accomplishes this through the following components and processes:
@@ -15,6 +17,8 @@ The main purpose of PKI is to enable secure and trusted communication over insec
 *    Digital Signatures: Digital signatures use the entity's private key to create a unique, tamper-evident signature that can be verified using the corresponding public key. Digital signatures provide authentication, integrity, and non-repudiation, ensuring that the data originated from the claimed sender and has not been altered.
 
 By utilizing PKI, entities can securely exchange sensitive information, establish secure connections (e.g., HTTPS), and verify the authenticity and integrity of digital content. PKI plays a crucial role in various applications, such as secure email, digital transactions, secure remote access, and digital document signing.
+
+# Questions
 
 1. Name the three main components which make up PKI.
 
