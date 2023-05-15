@@ -3,7 +3,7 @@
 * Cybersecurity products designed to automate specific processes. For example, vulnerability management products can be configured to automatically detect and scan devices on an enterprise network. They can then conduct an assessment based upon a set of security controls authorized by the organization. Once the assessment is complete, identified defects can be remediated.
 
 * Tools like security automation and orchestration (SOAR) products, robotic process automation (RPA) and custom-developed software and code that automate processes and perform analysis.
-SOAR products are purpose-built tools that orchestrate activities between other security tools and perform specific automation activities in response to identified threats. RPA tools are a broader set of automation tools that allow for a wide variety of processes to be automated. RPA tools have seen a significant increase in adoption in the HR and finance fields but can also be leveraged by cybersecurity teams.
+SOAR products are purpose-built tools that orchestrate activities between other security tools and perform specific automation activities in response to identified threats. RPA tools are a broader set of automation tools that allow for a wide variety of processes to be automated. RPA tools have seen a significant increase in adoption in the HR and finance fields, but can also be leveraged by cybersecurity teams.
 
 # Why Cybersecurity Automation? 
 
@@ -17,13 +17,13 @@ SOAR products are purpose-built tools that orchestrate activities between other 
 
 1. How would a security team benefit from implementing a SOAR solution?
 
-* A SOAR solution would benefit a security team by focusing on more mundane and repeatable work, by working togetether with different security tools they can help identify threats allowing the team to be more efficcient and devote themselves to more critical, creative and technical work to resolve issues and improve the organizational risk posture.
+* A SOAR solution would benefit a security team by focusing on more mundane and repeatable work, by working together with different security tools they can help identify threats allowing the team to be more efficient and devote themselves to more critical, creative and technical work to resolve issues and improve the organizational risk posture.
 
-* Engineering and Architecture: Automation will allow the cybersecurity team to focus on designing and implementing cybersecurity strategies, including initiatives such as zero trust and cyber hygiene within the enterprise.
+* Engineering and Architecture: Automation allows the cybersecurity team to focus on designing and implementing cybersecurity strategies, including initiatives such as zero trust and cyber hygiene within the enterprise.
 
-* Remediation Activities: The identified deficiencies from the implemented automation efforts will assist the technical and mission teams by providing more repeatable and actionable insight into the enterprise environment leading to fewer vulnerabilities.
+* Remediation Activities: The identified deficiencies from the implemented automation efforts will assist the technical and mission teams by providing more repeatable and actionable insight into the enterprise environment, leading to fewer vulnerabilities.
 
-* Automation Development and Engineering: Automation will become an important part of the cybersecurity program requiring its own resources related to ongoing and iterative automation design and implementation.
+* Automation Development and Engineering: Automation will become an important part of the cybersecurity program, requiring its own resources related to ongoing and iterative automation design and implementation.
 
 2. Explain how a SOAR solution fits into the Incident Response process.
 * 
