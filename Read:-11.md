@@ -26,4 +26,6 @@ SOAR products are purpose-built tools that orchestrate activities between other 
 * Automation Development and Engineering: Automation will become an important part of the cybersecurity program, requiring its own resources related to ongoing and iterative automation design and implementation.
 
 2. Explain how a SOAR solution fits into the Incident Response process.
-* 
+* A SOAR solution is helpful because we can have automations that help us respond to incidents in a controlled environment.
+We can for example have an automation to block malicious IP's, if a system in our network is infected with malware it can isolate the infected machine. It can also help with logs and event analytics.
+Having a SOAR solution is a benefit as it allows us to be more efficient when responding to incidents and to better mitigate the risks in our infrastructure.
