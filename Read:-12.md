@@ -1,10 +1,32 @@
 # Log Analysis with Splunk
 
+![SOC](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.alten.com%2Fwp-content%2Fuploads%2F2018%2F08%2Fshutterstock_1073337962.jpg&f=1&nofb=1&ipt=a53f04815c73fa698af5479ad6f3bb05f500f5329af09c26d0853dac83e2c395&ipo=images)
+
+The SOC leads real-time incident response and drives ongoing security improvements to protect the organization from cyber threats. By using a complex combination of the right tools and the right people to monitor and manage the entire network, a high-functioning SOC will:
+
+*  Provide proactive, around-the-clock surveillance of networks, hardware, and software for threat and breach detection, and incident response.
+*  Offer expertise on all the tools your organization uses, including third-party vendors, to ensure they can easily resolve security issues.
+*  Install, update and troubleshoot application software.
+*  Monitor and manage firewall and intrusion prevention systems.
+*  Scan and remediate antivirus, malware and ransomware solutions.
+*  Manage email, voice and video traffic.
+*  Help with patch management and whitelisting.
+*  Provide deep analysis of security log data from various sources.
+*  Analyze, investigate and document security trends.
+*  Investigate security breaches to understand the root cause of attacks and prevent future breaches.
+*  Enforce security policies and procedures.
+*  Supply backup, storage, and recovery.
+
+* The SOC is tasked with finding weaknesses — both outside and within the organization — through ongoing software and hardware vulnerability analysis, as well as actively gathering threat intelligence on known risks. So even when there are seemingly no active threats, SOC staff are proactively looking at ways to improve security. Vulnerability assessment includes actively trying to hack their own system to find weaknesses, known as penetration testing. Additionally, a core role of SOC personnel is security analysis: ensuring that the organization is using the correct security tools optimally and assessing what is and isn’t working.
+
+# Questions
 
 1. What are three tasks which SOCs often perform?
 
 * Provide proactive, around-the-clock surveillance of networks, hardware, and software for threat and breach detection, and incident response;
+
 * Provide deep analysis of security log data from various sources;
+
 * Enforce security policies and procedures.
 
 2. Explain what a SIEM solution is and how the SOC utilizes it in non-technical terms.
@@ -25,4 +47,4 @@
 
 3. How does the typical SOC team structure resemble the structure of an IT Help Desk.
 
-* A SOC and IT team structure are almost identical 
+* While both the SOC team and the IT Help Desk may have managers/team leads, analysts/technicians, and specialized roles, the SOC team's primary focus is on security monitoring and incident response, whereas the IT Help Desk focuses on providing technical support to end-users.
