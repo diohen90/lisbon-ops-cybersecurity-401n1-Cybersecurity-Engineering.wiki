@@ -2,6 +2,12 @@
 
 While traditional malware and attacks rely on crafted executables to function, fileless malware reside in memory to evade traditional scanners and detection methods. PowerShell, a legitimate management tool used by system administrators, provides an ideal cover for threat actors as they craft payloads heavily dependent on its deep Windows integration.
 
+The term "remote code execution" (RCE) refers to the capacity to run code or commands on a server or remote system from a different place or machine. It is a serious security flaw when an attacker gains unauthorised access to a target system and is able to execute their own code or commands on it.
+
+RCE vulnerabilities frequently result from vulnerabilities or weaknesses in network protocols, operating systems, or software programmes. These flaws give an attacker the ability to take advantage of the system and remotely execute arbitrary code, frequently with elevated privileges. The attacker can take control of the compromised machine after successfully exploiting it, run their own malicious code, install backdoors, steal confidential information, or carry out other types of attacks inside the target environment.
+
+# Questions
+
 1. You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
 
 * Protecting computer systems and networks from potential threats and attacks is my responsibility as a cyber threat analyst. I collaborate closely with businesses to recognize, assess, and combat online risks. It's like working as a digital detective!
