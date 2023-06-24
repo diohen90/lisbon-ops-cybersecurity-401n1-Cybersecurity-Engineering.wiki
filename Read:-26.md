@@ -8,7 +8,7 @@ RCE vulnerabilities frequently result from vulnerabilities or weaknesses in netw
 
 # Questions
 
-1. You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
+**1. You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?**
 
 * Protecting computer systems and networks from potential threats and attacks is my responsibility as a cyber threat analyst. I collaborate closely with businesses to recognize, assess, and combat online risks. It's like working as a digital detective!
 
@@ -20,7 +20,7 @@ RCE vulnerabilities frequently result from vulnerabilities or weaknesses in netw
 
 * Ultimately, my goal as a Cyber Threat Analyst is to stay one step ahead of cybercriminals by constantly monitoring the evolving threat landscape, identifying potential risks, and implementing proactive measures to ensure the security and integrity of computer systems and networks.
 
-2. Explain what makes PowerShell such an effective attack vector.
+**2. Explain what makes PowerShell such an effective attack vector.**
 
 * PowerShell is a scripting language and a command-line shell based on .NET classes that helps system administrators automate tasks in managing operating systems.
 
@@ -28,7 +28,7 @@ RCE vulnerabilities frequently result from vulnerabilities or weaknesses in netw
 
 * Attackers can use fileless malware to get around these safeguards by injecting payloads into running applications or by utilizing scripting. PowerShell is an ideal channel for delivering these attacks because of its wide deployment and access to all parts of a host via the .NET framework. Additionally, it is easy to develop scripts applicable for payload delivery, and because PowerShell is a trusted application, it will almost always be allowed to execute scripts with impunity.
 
-3. What are two things you can do to mitigate attacks that leverage PowerShell?
+**3. What are two things you can do to mitigate attacks that leverage PowerShell?**
 
 * Use application control where appropriate. PowerShell Constrained Language mode can be used to restrict access to sensitive or otherwise dangerous language elements such as those used to execute arbitrary Windows APIs or files.
 
