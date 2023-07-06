@@ -8,7 +8,7 @@ This is where malware analysis comes into the picture. Basically, malware analys
 
 # Questions
 
-1. You just started a new job as a Malware Analyst. Explain your job responsibilities to a family member.
+**1. You just started a new job as a Malware Analyst. Explain your job responsibilities to a family member.**
 
 * Investigating and analysing malware, sometimes known as harmful software, is my main task. Any software or code that is intended to damage computer systems or steal personal data is referred to as malware.
 My primary responsibility as a malware analyst is to research and comprehend malware. I'll be looking at many malware varieties, including viruses, worms, Trojan horses, ransomware, and spyware. To do this, I analyse the code's behaviour and capabilities, as well as its possible effects.
@@ -19,7 +19,7 @@ My primary responsibility as a malware analyst is to research and comprehend mal
 
 * In addition, I'll collaborate closely with other security experts to create malware prevention and detection tools. To recognise and stop known malware, this involves developing and maintaining antivirus signatures, intrusion detection rules, and other security controls.
 
-2. What are the six steps of the Malware Analysis process? What’s a good mnemonic you can use to remember it?
+**2. What are the six steps of the Malware Analysis process? What’s a good mnemonic you can use to remember it?**
 
 * Step 1: Capture the malware:  Before the actual analysis, you need access to a malicious piece of code in an uncompressed format. You can use a tool like HoneyDB to attract malware and capture it in an investigation-friendly environment.  
 
@@ -33,6 +33,6 @@ My primary responsibility as a malware analyst is to research and comprehend mal
 
 * Step 6: Document the results:  Depending on the tools you’re using, you will have detailed information on malware behaviour, tendencies, and interaction patterns with its surrounding digital environment. Consolidate these results into an exhaustive document that forms the deliverable for your malware analysis exercise.  Malware analysis is at the heart of cybersecurity innovation today. Analysts can work with governments, non-profit organizations, research institutions, and corporates to develop the body of knowledge around malware.
 
-3. You are tasked with analysing a new malware sample. Which type of malware analysis would you conduct first, and why?
+**3. You are tasked with analysing a new malware sample. Which type of malware analysis would you conduct first, and why?**
 
 * I would start with Static analysis as this type of analysis focuses on examining static properties like metadata, headers, embedded assets, etc. A quick static analysis often reveals enough information needed to create an indicator of compromise (IOC), a document recording the software’s malicious nature.
