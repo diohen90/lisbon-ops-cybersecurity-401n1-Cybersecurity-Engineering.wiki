@@ -16,12 +16,12 @@ Threat hunting has a more proactive and inquisitive approach than waiting for au
 **2. What is the primary objective of Threat Hunting?**
 
 * The primary objective of Threat Hunting is to proactively look for indications of malicious activity or potential threats within a network or system of an organisation.
-It's purpose is to identify vulnerabilities or threats before they can act, it is used alongside SIEMs, IPS and IDS as these systems are reactive and not enough to stop potential attacks or exploitations from vulnerabilities by threat actors.
+Its purpose is to identify vulnerabilities or threats before they can act, it is used alongside SIEMs, IPS and IDS as these systems are reactive and not enough to stop potential attacks or exploitations from vulnerabilities by threat actors.
 
-**3. Your organization has a fully functioning SOC but not active Threat Hunting. How would you advocate for your security organization to start Threat Hunting activities?**
+**3. Your organisation has a fully functioning SOC, but not active Threat Hunting. How would you advocate for your security organisation to start Threat Hunting activities?**
 
-* I would analyse the organization's existing security capabilities and identify any potential gaps or limitations, assessing the effectiviness of the current detection and prevention implemented mechanisms.
+* I would analyse the organisation's existing security capabilities and identify any potential gaps or limitations, assessing the effectiveness of the current detection and prevention implemented mechanisms.
 
-* Would use recent statistics regarding data breaches, according to a study from 2017 it took on average 191 days to identify a breach abd 66 days to contain it. It also costs on average $3.62 million in expenses to recover from data breaches. Having threat hunting will save millions.
+* Would use recent statistics regarding data breaches, according to a study from 2017 it took on average 191 days to identify a breach and 66 days to contain it. It also costs on average $3.62 million in expenses to recover from data breaches. Having threat hunting will save millions.
 
 * By proactively going after vulnerabilities, with threat hunting it can help identify and mitigate threats before they cause significant damage or go undetected for extended periods of time.
