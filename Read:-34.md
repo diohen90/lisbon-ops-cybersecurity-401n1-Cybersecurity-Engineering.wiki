@@ -6,14 +6,13 @@ As cybercriminals get more skilled, so do our methods for stopping them. Experts
 
 # Questions
 
-* 1. **What are the main differences between computer forensics and cybersecurity?**
+1. **What are the main differences between computer forensics and cybersecurity?**
 
 * Computer forensics is more reactive in nature, whereas cybersecurity is more focused on prevention. Computer forensics professionals concentrate on what to do once a hacker has gained access, while cybersecurity experts seek to keep hackers out.
 
 * These two disciplines collaborate closely to deter cybercriminals. A cybersecurity team will make security measures designed to protect data and information. If they are unsuccessful, a computer forensics team investigates the intrusion and attempts to recover the data.
 
-
-* 2. **What are the six stages of a computer forensics examination?**
+2. **What are the six stages of a computer forensics examination?**
 
 * Readiness. This stage helps the investigator make sure they are ready to take on investigation at any time. They ensure everyone has been trained correctly, ensure they understand legal ramifications of investigations, plan ahead for technical and non-technical issues, and make sure their equipment is ready anytime. 
 
