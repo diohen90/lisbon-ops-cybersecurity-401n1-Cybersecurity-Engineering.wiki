@@ -4,6 +4,8 @@ Mimikatz is an open-source application that allows users to view and save authen
 
 Attackers commonly use Mimikatz to steal credentials and escalate privileges because in most cases, endpoint protection software and antivirus systems will not detect or delete the attack. Conversely, pen testers use Mimikatz to detect and exploit vulnerabilities in your networks, so you can fix them.
 
+# Questions
+
 **1. Name the six credential-gathering techniques which Mimikatz is able to perform and explain how two of them work.**
 
 * Pass-the-hash: Windows used to store password data in an NTLM hash. Attackers use Mimikatz to pass that exact hash string to the target computer to log in. Attackers don’t even need to crack the password — they just need to use the hash string as-is. It’s the equivalent of finding the master key to a building on the lobby floor. You need just that one key to get into all the doors.
